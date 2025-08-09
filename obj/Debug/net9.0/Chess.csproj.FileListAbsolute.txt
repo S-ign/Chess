@@ -1,0 +1,15 @@
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/Chess.GeneratedMSBuildEditorConfig.editorconfig
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/Chess.AssemblyInfoInputs.cache
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/Chess.AssemblyInfo.cs
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/Chess.csproj.CoreCompileInputs.cache
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/Chess.sourcelink.json
+/home/sign/git/csharp/Chess/bin/Debug/net9.0/Chess
+/home/sign/git/csharp/Chess/bin/Debug/net9.0/Chess.deps.json
+/home/sign/git/csharp/Chess/bin/Debug/net9.0/Chess.runtimeconfig.json
+/home/sign/git/csharp/Chess/bin/Debug/net9.0/Chess.dll
+/home/sign/git/csharp/Chess/bin/Debug/net9.0/Chess.pdb
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/Chess.dll
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/refint/Chess.dll
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/Chess.pdb
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/Chess.genruntimeconfig.cache
+/home/sign/git/csharp/Chess/obj/Debug/net9.0/ref/Chess.dll
